@@ -1,0 +1,7 @@
+numpy>=2.3.4
+google-genai
+aisuite
+python-dotenv
+openai
+fastapi
+uvicorn
